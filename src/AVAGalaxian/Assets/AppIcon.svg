@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAGalaxian's icon: an alien convoy in rows of chevrons under a gold star leader, one of them peeling away on a
+       dotted dive towards a bolt fired up from below, in a starfield, in our own colours and shapes. The source of
+       AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the same
+       picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#040a1a"/>
+      <stop offset="1" stop-color="#0a2a3a"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#space)"/>
+    <g fill="#ffffff">
+      <circle cx="40" cy="44" r="2.5"/><circle cx="214" cy="40" r="3"/><circle cx="32" cy="196" r="2.5"/>
+      <circle cx="90" cy="226" r="2"/><circle cx="226" cy="230" r="2.5"/><circle cx="70" cy="62" r="2"/>
+    </g>
+    <!-- the convoy -->
+    <g stroke="#06121e" stroke-width="4" stroke-linejoin="round">
+      <path d="M128 56 L138 74 L158 76 L143 89 L148 108 L128 98 L108 108 L113 89 L98 76 L118 74 Z" fill="#ffd84a"/>
+      <path d="M52.0 92.0 L68 101.6 L84.0 92.0 L76.8 116.0 L68 108.8 L59.2 116.0 Z" fill="#ff4a8a"/><path d="M92.0 92.0 L108 101.6 L124.0 92.0 L116.8 116.0 L108 108.8 L99.2 116.0 Z" fill="#ff4a8a"/><path d="M132.0 92.0 L148 101.6 L164.0 92.0 L156.8 116.0 L148 108.8 L139.2 116.0 Z" fill="#ff4a8a"/><path d="M32.0 128.0 L48 137.6 L64.0 128.0 L56.8 152.0 L48 144.8 L39.2 152.0 Z" fill="#3ad8c8"/><path d="M72.0 128.0 L88 137.6 L104.0 128.0 L96.8 152.0 L88 144.8 L79.2 152.0 Z" fill="#3ad8c8"/><path d="M112.0 128.0 L128 137.6 L144.0 128.0 L136.8 152.0 L128 144.8 L119.2 152.0 Z" fill="#3ad8c8"/><path d="M152.0 128.0 L168 137.6 L184.0 128.0 L176.8 152.0 L168 144.8 L159.2 152.0 Z" fill="#3ad8c8"/><path d="M192.0 128.0 L208 137.6 L224.0 128.0 L216.8 152.0 L208 144.8 L199.2 152.0 Z" fill="#3ad8c8"/>
+    </g>
+    <!-- one peels away and dives -->
+    <path d="M190 106 Q238 120 220 176" fill="none" stroke="#ff4a8a" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g stroke="#06121e" stroke-width="4" stroke-linejoin="round" transform="rotate(35 196 196)"><path d="M177.6 182.2 L196 193.24 L214.4 182.2 L206.12 209.8 L196 201.52 L185.88 209.8 Z" fill="#ff4a8a"/></g>
+    <!-- a bolt fired up from below -->
+    <path d="M118 236 L118 214 M118 194 L118 180" stroke="#fff06a" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#2a8a9a" stroke-opacity="0.7" stroke-width="5"/>
+</svg>
